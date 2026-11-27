@@ -1,0 +1,12 @@
+// Espaço reservado para interações futuras da plataforma RoboTeen.
+document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll("form").forEach((form) => {
+        form.addEventListener("submit", () => {
+            const button = form.querySelector('button[type="submit"]');
+            if (button) {
+                button.disabled = true;
+                button.textContent = "Enviando...";
+            }
+        });
+    });
+});
